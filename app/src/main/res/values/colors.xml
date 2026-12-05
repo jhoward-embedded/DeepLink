@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_deep">#070B14</color>
+    <color name="bg_app">#0A1120</color>
+    <color name="surface">#0E1726</color>
+    <color name="surface_high">#12203A</color>
+    <color name="stroke">#1E3350</color>
+
+    <color name="cyan">#22D3EE</color>
+    <color name="blue">#3B82F6</color>
+    <color name="purple">#A78BFA</color>
+
+    <color name="text_primary">#E6F1FF</color>
+    <color name="text_secondary">#8FA3BF</color>
+    <color name="text_muted">#5B6B85</color>
+
+    <color name="ok">#34D399</color>
+    <color name="warn">#F59E0B</color>
+    <color name="danger">#F87171</color>
+
+    <color name="ic_launcher_background">#0B1220</color>
+</resources>

@@ -1,0 +1,16 @@
+[package]
+name = "deeplink_core"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "deeplink_core"
+crate-type = ["cdylib", "lib"]
+
+[dependencies]
+uniffi = { version = "0.28", features = ["cli"] }
+rand = "0.8"
+
+[[bin]]
+name = "uniffi-bindgen"
+path = "uniffi-bindgen.rs"
